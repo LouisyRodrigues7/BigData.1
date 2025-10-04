@@ -9,7 +9,7 @@ class PagamentosMensaisProcessador:
         data_str = data.get("AnoMes")
         quantidade_pix = int(data.get("quantidadePix", 0 ))
         valor_pix = float(data.get("valorPix", 0))
-        quantidade_ted = int(data.get("valorTED", 0 ))
+        quantidade_ted = int(data.get("quantidadeTED", 0))
         quantidade_boleto = int(data.get("quantidadeBoleto", 0))
         valor_boleto = float(data.get("valorBoleto", 0))
         

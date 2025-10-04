@@ -1,5 +1,5 @@
 import requests 
-from app.models.pagamentos_mensais import MeioPagamento
+from app.models.pagamentos_mensais import PagamentosMensais
 
 #Sevice  para lidar com coleta da api e pre-processamento
 
@@ -11,8 +11,8 @@ class PagamentosMensaisServicos:
         
     def obter_e_processar(self):
         reposta = resquests.get(self.url_api)
-        resposta.raise_for_status()
-        dados = reposta.jason()
+        resposta = requests.get(self.url_api)
+        dados = resposta.json()
         dados_brutos = dados.get("value", [])
         
         #pre processa cada item da reposta

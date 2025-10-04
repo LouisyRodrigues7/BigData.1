@@ -1,4 +1,4 @@
-from app.confi import Configuracao
+from config import Configuracao
 from app.repositories.pagamentos_mensais_repositorio import PagamentosMensaisRepositorio
 from app.services.pagamentos_mensais_servicos import PagamentosMensaisServicos
 from app.preprocessors.pagamentos_mensais_preprocessador import PagamentosMensaisProcessador
